@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="kaa-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alımbek sayt jasaydı</title>
+<meta property="og:title" content="Alımbek sayt jasaydı">
+<meta property="og:description" content="Kafe, dúkan hám restoranlar ushın sayt">
+<meta property="og:url" content="https://alimbek.uz/">
+<meta property="og:type" content="website">
+<meta name="description" content="Nókistegi kafe, dúkan hám restoranlar ushın sayt. Menyu, bahalar, karta hám qońıraw túymesi bir bette.">
+<link rel="canonical" href="https://alimbek.uz/">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light;--sun:#ffc23d;--ink:#191d3a;--red:#d0341d;--teal:#0b7a75;--cream:#fff4d9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--sun);color:var(--ink);font:17px/1.55 Onest,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2{font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,58px)}h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:21px;line-height:1.25;font-weight:800}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.band{padding:clamp(48px,6vw,88px) max(5vw,18px)}
+.in{max-width:1180px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 24px;border-radius:14px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;text-align:center;line-height:1.2}
+.btn:hover{background:#b02a16}
+.btn.alt{background:#fff;color:var(--ink)}.btn.alt:hover{background:var(--cream)}
+.btn svg{flex:none}
+header{position:sticky;top:0;z-index:9;background:var(--sun)}
+header .in{display:flex;align-items:center;gap:16px;padding:10px 0}
+header{padding:0 max(5vw,18px)}
+.logo{font-weight:800;font-size:22px;text-decoration:none;letter-spacing:-.02em;margin-right:auto}
+nav{display:flex;gap:20px;font-weight:600;font-size:16px}nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.lang{display:flex;background:#fff;border-radius:12px;padding:3px}
+.lang button{border:0;background:none;color:var(--ink);font:600 15px Onest,sans-serif;min-width:44px;height:44px;border-radius:9px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:#fff}
+#top{padding:clamp(20px,3vw,44px) max(5vw,18px) 0;overflow:hidden}
+#top .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:end}
+.say{padding-bottom:clamp(28px,4vw,64px);align-self:center}
+.say>p{margin:18px 0 24px;font-size:19px;max-width:34em}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.scene{position:relative}
+.scene>svg{width:100%;height:auto;overflow:visible}
+.phone{position:absolute;right:1%;bottom:4.5%;width:clamp(178px,40%,236px);background:#10132a;border-radius:30px;padding:8px;box-shadow:0 22px 30px -10px #7a4b0088}
+.scr{background:#fff;border-radius:23px;overflow:hidden;font-size:13px;line-height:1.3}
+.pic{height:84px}.pic svg{width:100%;height:100%}
+.scr .b{padding:11px 12px 13px;display:grid;gap:8px}
+.scr strong{font-size:17px;line-height:1.12;font-weight:800;overflow-wrap:anywhere}
+.scr .open{color:var(--teal);font-weight:600}
+.scr li{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px solid #e9e4d8}.scr li b{font-weight:600;white-space:nowrap}
+.scr .two{display:grid;grid-template-columns:4fr 3fr;gap:6px}.scr .two span{background:var(--red);color:#fff;border-radius:9px;padding:9px 4px;text-align:center;font-weight:600}.scr .two span+span{background:var(--cream);color:var(--ink)}
+.try{background:var(--ink);color:#fff}
+.try .in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px 24px;align-items:end;padding:22px 0}
+.try{padding:0 max(5vw,18px)}
+.try h2{font-size:22px;line-height:1.2;grid-column:1/-1;letter-spacing:-.01em}
+.try label{display:block;font-size:15px;margin-bottom:6px}
+.try input{width:100%;height:50px;border-radius:12px;border:2px solid #fff;padding:0 14px;font:600 17px Onest,sans-serif;color:var(--ink);background:#fff}
+.try :focus-visible{outline-color:var(--sun)}
+.kinds{display:flex;gap:6px}
+.kinds button{height:50px;padding:0 16px;border-radius:12px;border:2px solid #6d7197;background:none;color:#fff;font:600 16px Onest,sans-serif;cursor:pointer}
+.kinds button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.small{font-size:15px}
+.try .small{grid-column:1/-1;color:#cfd2ea}
+#have{background:#fff}
+#have ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 40px;margin-top:38px}
+#have li svg{width:52px;height:52px;margin-bottom:12px}
+#bot{background:#c3e8e4}#bot .in{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,6vw,88px);align-items:center}
+#bot .lead{margin-top:14px;font-size:19px;max-width:32em}#bot ul{margin:24px 0 28px;border-top:2px solid var(--ink)}#bot li{padding:14px 0;border-bottom:1px solid #8cc3bd}#bot li h3{font-size:19px}
+.chat{background:#fff;border-radius:22px;padding:0 16px 14px;display:flex;flex-direction:column;gap:9px;box-shadow:0 22px 34px -16px #0b4f4b88;overflow:hidden}
+.chat p{background:#e9f5f3;border-radius:16px 16px 16px 4px;padding:10px 14px;align-self:flex-start;max-width:86%}
+.chat .top{background:var(--teal);color:#fff;border-radius:0;align-self:stretch;max-width:none;margin:0 -16px 6px;padding:13px 16px;font-weight:600;display:flex;gap:12px;align-items:center}.chat .top b{width:34px;height:34px;border-radius:50%;background:var(--sun);border:8px solid #fff}
+.chat .my{background:var(--ink);color:#fff;align-self:flex-end;border-radius:16px 16px 4px 16px}
+.keys{display:grid;grid-template-columns:1fr 1fr;gap:8px}.keys span{border:2px solid var(--teal);color:#075550;border-radius:12px;padding:9px 6px;text-align:center;font-weight:600}
+.chat small{font-size:14px;color:#4b5a63;margin-top:4px}
+#more{background:var(--sun)}#more ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 40px;margin:34px 0 32px}#more li svg{width:64px;height:64px;margin-bottom:14px}#more li h3{font-size:22px;margin-bottom:6px}#more .w{background:var(--ink)}#more .w:hover{background:#0e1128}
+#work{background:var(--cream)}
+#work .in>p{margin-top:12px;max-width:40em}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 32px;margin-top:36px}
+.shots article:first-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:32px;align-items:center}
+.shots a.im{display:block;border-radius:14px;overflow:hidden;box-shadow:0 16px 30px -14px #5a3a0077}
+.shots img{width:100%;height:auto;aspect-ratio:8/5}
+.shots h3{margin-top:18px;font-size:23px}.shots article:first-child h3{margin-top:0;font-size:28px}
+.shots p{margin:8px 0 12px}
+.go{font-weight:600;color:var(--red);text-underline-offset:4px;display:inline-block;padding:8px 0}
+.bot{margin-top:36px;padding-top:24px;border-top:2px solid var(--ink)}
+#how{background:var(--teal);color:#fff}
+#how ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:42px;counter-reset:s}
+#how li{position:relative;padding-top:58px;counter-increment:s}
+#how li::before{content:counter(s);position:absolute;top:0;left:0;width:42px;height:42px;border-radius:50%;background:var(--sun);color:var(--ink);font-weight:800;font-size:20px;display:grid;place-items:center;z-index:1}
+#how li:not(:last-child)::after{content:"";position:absolute;top:20px;left:42px;right:-28px;height:3px;background:var(--sun)}
+#how p{margin-top:6px}
+#price{background:#fff}
+.plans{margin-top:30px;border-top:3px solid var(--ink)}
+.plans li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,3fr);gap:10px 32px;align-items:center;padding:24px 0;border-bottom:1px solid #cfc9ba}
+.plans h3{font-size:24px}
+.sum{font-weight:800;font-size:clamp(20px,2.4vw,26px);line-height:1.2;text-align:right}
+.sum.no{font-size:16px;font-weight:600;white-space:normal;text-align:center;border:2px dashed var(--red);border-radius:12px;color:var(--red);padding:14px 12px}
+#me{padding-bottom:0}
+#me .in{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(24px,5vw,72px);align-items:end}
+#me img{width:100%;max-width:400px;margin:auto}
+#me .t{align-self:center;padding-bottom:clamp(40px,6vw,88px)}
+#me p{margin-top:16px;font-size:19px;max-width:32em}
+#call{background:var(--red);color:#fff}
+#call .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 48px;align-items:center}
+.tel{display:inline-block;font-weight:800;font-size:clamp(31px,5.4vw,64px);line-height:1.1;text-decoration:none;letter-spacing:-.02em;margin-top:14px;white-space:nowrap}
+#call .row{flex-direction:column;align-items:stretch}
+#call .btn.w{background:var(--ink)}#call .btn.w:hover{background:#0e1128}
+#call :focus-visible{outline-color:#fff}
+footer{background:var(--ink);color:#fff;padding:24px max(5vw,18px)}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+@media(max-width:900px){nav{display:none}#top .in{grid-template-columns:1fr;gap:4px}.say{padding-bottom:20px}.scene{width:100%;max-width:600px;margin:auto}#have ul{grid-template-columns:repeat(2,minmax(0,1fr))}#how ol{grid-template-columns:1fr 1fr;row-gap:36px}#how li:nth-child(2)::after{display:none}
+.try .in{grid-template-columns:1fr}#call .in{grid-template-columns:1fr}#call .row{flex-direction:row}}
+@media(max-width:700px){.say>p{font-size:18px}.row .btn{flex:1 1 auto}
+.shots,.shots article:first-child{grid-template-columns:1fr;gap:18px}.shots{gap:44px}.shots article:first-child h3{font-size:23px}.shots h3{margin-top:0}.shots article{display:grid;gap:14px}
+.plans li,#me .in,#bot .in,#more ul{grid-template-columns:1fr}.sum{text-align:left}.sum.no{text-align:center}#me .t{order:-1;padding-bottom:0}#me img{max-width:300px}
+.kinds button{flex:1;padding:0 6px;font-size:15px}}
+.phone{right:0}
+@media(max-width:520px){.scene{padding-bottom:calc(325px - 50vw)}.scene::after{content:"";position:absolute;left:-40px;right:-40px;bottom:0;height:calc(326px - 50vw);background:#c9871b}.phone{z-index:1;bottom:14px;width:190px}
+#have ul{grid-template-columns:1fr;gap:22px}#have li{display:grid;grid-template-columns:52px 1fr;gap:0 16px}#have li svg{grid-row:1/3;margin:0}
+#how ol{grid-template-columns:1fr;gap:0}#how li{padding:6px 0 30px 62px;min-height:92px}#how li:not(:last-child)::after,#how li:nth-child(2)::after{display:block;top:42px;bottom:0;left:20px;right:auto;width:3px;height:auto}#how li:last-child{padding-bottom:0}
+.logo{font-size:18px}.lang button{min-width:35px;font-size:14px}header .in{gap:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<a class="logo" href="#top">alimbek.uz</a>
+<nav><a href="#work" data-t="n1">Jumıslarım</a><a href="#price" data-t="n2">Bahalar</a><a href="#call" data-t="n3">Baylanıs</a></nav>
+<div class="lang" role="group" aria-label="Тил / Til / Язык"><button id="l-qq" lang="kaa-Latn" aria-label="Qaraqalpaqsha">QQ</button><button id="l-kk" lang="kaa-Cyrl" aria-label="Қарақалпақша (кирилл)">ҚҚ</button><button id="l-uz" lang="uz" aria-label="O‘zbekcha">UZ</button><button id="l-ru" lang="ru" aria-label="Русский">RU</button><button id="l-en" lang="en" aria-label="English">EN</button></div>
+</div></header>
+<main>
+<section id="top"><div class="in">
+<div class="say">
+<h1 data-t="h1">Kafeńiz yamasa dúkanıńız ushın sayt</h1>
+<p data-t="sub">Klient menyu hám bahalardı telefonınan kóredi, mánzilińizdi kartadan tabadı hám bir basıp qońıraw etedi. Nókistegi kafe, dúkan hám restoranlar ushın isleymen. Telegram-bot ta jasayman.</p>
+<div class="row"><a class="btn tg" href="https://t.me/mr_successor" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 3 2 10.8l6 2.1L18 6.6l-7.6 7.5L10 20l3.3-3.2 4.6 3.4z"/></svg><span data-t="b1">Telegramda jazıw</span></a><a class="btn alt" href="tel:+998906543398" data-t="b2">Qońıraw etiw</a></div>
+</div>
+<div class="scene">
+<svg viewBox="0 0 640 520" role="img" aria-labelledby="sc"><title id="sc" data-t="alt">Kafe imaratı hám onıń telefondaǵı saytı</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2=".6" y2="1"><stop offset="0" stop-color="#9fe0da"/><stop offset="1" stop-color="#2f9f9b"/></linearGradient><linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#f6dfb4"/></linearGradient><clipPath id="aw"><path d="M22 176H500l26 62H-4z"/></clipPath></defs>
+<circle cx="560" cy="96" r="62" fill="#ffd97f"/>
+<path d="M510 520V250q0-14 14-14h130v284z" fill="#f0a92a"/><path d="M548 282h32v40h-32zM602 282h32v40h-32z" fill="#ffd97f"/>
+<path d="M20 60h484v436H20z" fill="url(#w)"/><path d="M8 44h508v22H8z" fill="#191d3a"/><path d="M8 66h508v7H20z" fill="#d9bd85"/>
+<rect x="44" y="88" width="436" height="72" rx="10" fill="#0b7a75"/><rect x="44" y="152" width="436" height="8" rx="4" fill="#075550"/>
+<text id="sign" x="262" y="135" text-anchor="middle" fill="#fff" font-family="Onest,sans-serif" font-weight="800" font-size="34"></text>
+<path d="M48 250h170v170H48z" fill="#8a4a22"/><path d="M58 250h150v160H58z" fill="url(#g)"/><path d="M58 330 138 250h34L58 364z" fill="#fff" opacity=".35"/>
+<path d="M130 250v160" stroke="#8a4a22" stroke-width="7"/><path d="M40 418h186v14H40z" fill="#6d3816"/>
+<g id="goods"></g>
+<path d="M246 246h112v250H246z" fill="#8a4a22"/><path d="M258 258h88v146h-88z" fill="url(#g)"/><path d="M258 330 330 258h16v14L258 360z" fill="#fff" opacity=".35"/><path d="M258 418h88v66h-88z" fill="#a65c2c"/><circle cx="336" cy="412" r="6" fill="#ffc23d"/>
+<path d="M380 250h110v170H380z" fill="#8a4a22"/><path d="M390 250h90v160h-90z" fill="url(#g)"/>
+<path d="M-4 238H526v14H20z" fill="#7d4a12" opacity=".28"/>
+<g clip-path="url(#aw)"><path d="M-10 170h560v80H-10z" fill="#fff"/><path id="st" fill="#d0341d"/></g><path id="sco" fill="#fff"/><path id="scr" fill="#d0341d"/>
+<path d="M-1600 496H1400v24H-1600z" fill="#c9871b"/><path d="M-1600 496H1400v6H-1600z" fill="#e6a02b"/>
+<ellipse cx="104" cy="497" rx="62" ry="7" fill="#7d4a12" opacity=".35"/>
+<path d="M60 440h88v8H60zM99 448h10v46H99zM80 490h48v6H80z" fill="#191d3a"/><path d="M84 422h26v12q0 6-6 6H90q-6 0-6-6zM110 425h5q5 0 5 5t-5 5h-5" fill="#fff" stroke="#191d3a" stroke-width="2"/><path d="M92 416q-5-6 0-11t0-10M102 416q-5-6 0-11t0-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<path d="M176 452h38l-5 44h-28z" fill="#d0341d"/><path d="M200 452h14l-5 44h-10z" fill="#a52613"/><path d="M195 452q-30-22-22-58 24 18 22 58 4-40 26-46 2 34-26 46" fill="#1d7f3f"/><path d="M195 452q-6-46 4-72 14 34-4 72" fill="#2fa157"/>
+</svg>
+<div class="phone"><div class="scr"><div class="pic" id="pic"></div><div class="b"><strong id="nm"></strong><span class="open" data-t="open">Ashıq, 09:00–22:00</span><ul id="it"></ul><div class="two"><span data-t="p1">Qońıraw</span><span data-t="p2">Karta</span></div></div></div></div>
+</div></div></section>
+<section class="try"><div class="in">
+<h2 data-t="t0">Óz saytıńızdı kórip kóriń</h2>
+<div><label id="kl" data-t="t1">Biznes túri</label><div class="kinds" role="group" aria-labelledby="kl"><button id="k0"></button><button id="k1"></button><button id="k2"></button></div></div>
+<div><label for="biz" data-t="t2">Biznesińizdiń atı</label><input id="biz" maxlength="24" autocomplete="organization"></div>
+<a class="btn tg" href="https://t.me/mr_successor" target="_blank" rel="noopener" data-t="t3">Usınday sayt kerek</a>
+<p class="small" data-t="t4">Bul úlgi. Súwret, menyu hám bahalar mısal ushın qoyılǵan.</p>
+</div></section>
+<section id="have" class="band"><div class="in"><h2 data-t="f0">Saytıńızda ne boladı</h2><ul>
+<li><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="8" y="3" width="36" height="46" rx="5" fill="#191d3a"/><rect x="13" y="8" width="26" height="36" rx="2" fill="#ffc23d"/><path d="M17 16h12M17 24h12M17 32h12M33 16h3M33 24h3M33 32h3" stroke="#191d3a" stroke-width="3"/></svg><h3 data-t="f1">Menyu yamasa tovarlar</h3><p data-t="g1">Hár biriniń súwreti hám bahası menen.</p></li>
+<li><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M3 14l15-6 16 6 15-6v32l-15 6-16-6-15 6z" fill="#0b7a75"/><path d="M18 8l16 6v32l-16-6z" fill="#7cc7c1"/><path d="M26 34q-10-10-10-17a10 10 0 0 1 20 0q0 7-10 17z" fill="#d0341d"/><circle cx="26" cy="17" r="4" fill="#fff"/></svg><h3 data-t="f2">Mánzil hám jumıs waqtı</h3><p data-t="g2">Karta ashıladı, klient joldı ózi tabadı.</p></li>
+<li><svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="23" fill="#d0341d"/><path d="M17 14l5 0 3 8-4 3q3 6 8 8l3-4 7 3v5q-1 3-5 3-18-3-20-21 0-4 3-5z" fill="#fff"/></svg><h3 data-t="f3">Qońıraw hám Telegram</h3><p data-t="g3">Bir basıp sizge qońıraw etedi yamasa jazadı.</p></li>
+<li><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M4 8h32v22H18l-9 8v-8H4z" fill="#191d3a"/><path d="M18 20h30v20h-5v8l-9-8H18z" fill="#ffc23d"/><path d="M24 27h18M24 33h12" stroke="#191d3a" stroke-width="3"/></svg><h3 data-t="f4">Bir neshe til</h3><p data-t="g4">Qaraqalpaq, ózbek, rus. Kerek bolsa, inglis tili de.</p></li>
+<li><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="2" y="7" width="48" height="38" rx="5" fill="#0b7a75"/><path d="M6 19h40v22H6z" fill="#fff"/><rect x="16" y="11" width="30" height="5" rx="2.5" fill="#fff"/><circle cx="9" cy="13" r="2.2" fill="#ffc23d"/><text x="26" y="35" font-family="Onest,sans-serif" font-weight="800" font-size="15" text-anchor="middle" fill="#d0341d">.uz</text></svg><h3 data-t="f5">Ózińizdiń .uz mánzilińiz</h3><p data-t="g5">Atın vizitkaǵa hám vıveskaǵa jazıwǵa boladı.</p></li>
+<li><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="2" y="8" width="38" height="28" rx="3" fill="#191d3a"/><path d="M6 12h30v20H6z" fill="#7cc7c1"/><path d="M14 36h14l3 8H11z" fill="#191d3a"/><rect x="30" y="17" width="19" height="32" rx="4" fill="#d0341d"/><path d="M33 21h13v22H33z" fill="#fff"/></svg><h3 data-t="f6">Telefonǵa qolaylı</h3><p data-t="g6">Telefonda da, kompyuterde de anıq kórinedi.</p></li>
+</ul></div></section>
+<section id="bot" class="band"><div class="in"><div><h2 data-t="q0">Biznesińiz ushın Telegram-bot</h2><p class="lead" data-t="q1">Klient Telegramnan shıqpay-aq buyırtpa beredi yamasa orın bronlaydı.</p><ul>
+<li><h3 data-t="q2">Buyırtpa qabıllaw</h3><p data-t="q3">Menyu yamasa tovarlar botta kórinedi, klient keregin tańlaydı.</p></li>
+<li><h3 data-t="q4">Orın bronlaw</h3><p data-t="q5">Klient kúndi hám waqıttı ózi tańlaydı.</p></li>
+<li><h3 data-t="q6">Sizge xabar</h3><p data-t="q7">Hár bir buyırtpa siziń Telegramıńızǵa keledi.</p></li></ul>
+<a class="btn tb" href="https://t.me/mr_successor" target="_blank" rel="noopener" data-t="q8">Bot haqqında jazıw</a></div>
+<div class="chat"><p class="top"><b></b><span data-t="q9">Siziń botıńız</span></p><p data-t="u1">Assalawma áleykum! Sizge ne kerek?</p><div class="keys"><span data-t="u2">Menyu</span><span data-t="q4">Orın bronlaw</span></div><p class="my" data-t="q4">Orın bronlaw</p><p data-t="u3">Qay kúnge hám neshe adamǵa?</p><p class="my" data-t="u4">Shembi, 19:00, 4 adam</p><p data-t="u5">Orın bronlandı. Sizdi kútemiz!</p><small data-t="u6">Bul sáwbet mısal ushın.</small></div>
+</div></section>
+<section id="more" class="band"><div class="in"><h2 data-t="v0">Basqa xızmetler</h2><ul>
+<li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="9" width="56" height="46" rx="7" fill="#fff"/><path d="M4 21V16a7 7 0 0 1 7-7h42a7 7 0 0 1 7 7v5z" fill="#0b7a75"/><path d="M13 31l4 4 7-8M13 44l4 4 7-8" fill="none" stroke="#d0341d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 32h21M31 45h14" stroke="#191d3a" stroke-width="4" stroke-linecap="round"/></svg><h3 data-t="v1">Mektep portalı</h3><p data-t="v2">Jeke mektepler hám oqıw orayları ushın. Qatnas, test hám hújjetler bir jerde.</p></li>
+<li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="8" width="46" height="30" rx="5" fill="#0b7a75" transform="rotate(8 37 23)"/><rect x="4" y="24" width="48" height="32" rx="5" fill="#fff"/><circle cx="17" cy="40" r="7" fill="#d0341d"/><path d="M30 36h15M30 45h10" stroke="#191d3a" stroke-width="4" stroke-linecap="round"/></svg><h3 data-t="v3">Logotip hám vizitka</h3><p data-t="v4">Saytıńız benen bir túste hám bir stilde.</p></li>
+<li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M4 26l18-7 20 7 18-7v34l-18 7-20-7-18 7z" fill="#fff"/><path d="M22 19v34M42 26v34" stroke="#0b7a75" stroke-width="3"/><path d="M32 46S18 31 18 19a14 14 0 0 1 28 0c0 12-14 27-14 27z" fill="#d0341d"/><circle cx="32" cy="19" r="5.5" fill="#fff"/></svg><h3 data-t="v5">Google Maps hám Yandex Maps</h3><p data-t="v6">Kafeńizdi yamasa dúkanıńızdı kartaǵa qosaman. Mánzil, jumıs waqtı hám telefon kórinip turadı.</p></li></ul>
+<a class="btn w ot" href="https://t.me/mr_successor" target="_blank" rel="noopener" data-t="b1">Telegramda jazıw</a></div></section>
+<section id="work" class="band"><div class="in"><h2 data-t="w0">Men jasaǵan saytlar</h2><p data-t="w9">Úshewi de házir islep tur. Ashıp, ózińiz kóriń.</p>
+<div class="shots">
+<article><a class="im" href="https://kegeyliqm.uz" target="_blank" rel="noopener"><img src="school.webp" alt="kegeyliqm.uz" width="960" height="600"></a><div><h3>kegeyliqm.uz</h3><p data-t="w1">Kegeyli rayonı qánigelestirilgen mektebiniń saytı, tórt tilde. Jańalıqlar, sabaq kestesi, qabıllaw hám mektep portalı bar. 2024-jıldan beri júrgizip kelemen.</p><a class="go" href="https://kegeyliqm.uz" target="_blank" rel="noopener" data-t="go">Sayttı ashıw</a></div></article>
+<article><a class="im" href="https://alem24.uz" target="_blank" rel="noopener"><img src="alem24.webp" alt="alem24.uz" width="960" height="600"></a><div><h3>alem24.uz</h3><p data-t="w2">Qaraqalpaq tilindegi jańalıqlar saytı, kirill hám latın álipbesinde. Hawa rayı hám valyuta kursı da bar.</p><a class="go" href="https://alem24.uz" target="_blank" rel="noopener" data-t="go">Sayttı ashıw</a></div></article>
+<article><a class="im" href="https://visitaral.uz" target="_blank" rel="noopener"><img src="aral.webp" alt="visitaral.uz" width="960" height="600"></a><div><h3>visitaral.uz</h3><p data-t="w3">Aral teńizine sayahatlar, tórt tilde. Klient bahanı ózi esaplaydı hám sayahattı sayttan bronlaydı.</p><a class="go" href="https://visitaral.uz" target="_blank" rel="noopener" data-t="go">Sayttı ashıw</a></div></article>
+</div></div></section>
+<section id="how" class="band"><div class="in"><h2 data-t="s0">Qalay isleymiz</h2><ol>
+<li><h3 data-t="s1">Sóylesemiz</h3><p data-t="r1">Biznesińiz hám sizge ne kerek ekeni haqqında aytıp beresiz.</p></li>
+<li><h3 data-t="s2">Material jıynaymız</h3><p data-t="r2">Menyu, bahalar hám súwretlerdi maǵan jiberesiz.</p></li>
+<li><h3 data-t="s3">Úlgini kóresiz</h3><p data-t="r3">Sayttı telefonıńızda kórip, neni ózgertiw kerekligin aytasız.</p></li>
+<li><h3 data-t="s4">Sayt ashıladı</h3><p data-t="r4">Siz «boladı» degennen keyin sayt .uz mánzilińizde iske túsedi.</p></li>
+</ol></div></section>
+<section id="price" class="band"><div class="in"><h2 data-t="n2">Bahalar</h2><ul class="plans">
+<li><h3 data-t="c1">Bir betli sayt</h3><p data-t="d1">Menyu yamasa xızmetler, jumıs waqtı, karta, qońıraw túymesi.</p><div class="sum" data-p="one"></div></li>
+<li><h3 data-t="c2">Kóp betli sayt</h3><p data-t="d2">Tovarlar katalogı, jańalıqlar, bronlaw, bir neshe til.</p><div class="sum" data-p="many"></div></li>
+<li><h3 data-t="c3">Ay sayın jańalaw</h3><p data-t="d3">Baha, menyu hám súwretlerdi siz ushın ózgertip turaman.</p><div class="sum" data-p="care"></div></li>
+<li><h3 data-t="c4">Telegram-bot</h3><p data-t="d4">Buyırtpa hám bron qabıllaw, sizge xabar jiberiw.</p><div class="sum" data-p="bot"></div></li>
+<li><h3 data-t="v1">Mektep portalı</h3><p data-t="d5">Qatnas, test hám hújjetler. Mektep hám oqıw orayları ushın.</p><div class="sum" data-p="portal"></div></li>
+<li><h3 data-t="v3">Logotip hám vizitka</h3><p data-t="d6">Ekewi birge yamasa birewi.</p><div class="sum" data-p="logo"></div></li>
+<li><h3 data-t="v5">Google Maps hám Yandex Maps</h3><p data-t="d7">Kafeńizdi yamasa dúkanıńızdı kartaǵa qosıw.</p><div class="sum" data-p="maps"></div></li>
+</ul></div></section>
+<section id="me" class="band"><div class="in"><img src="alimbek.webp" alt="Alımbek Jumamuratov" width="486" height="584"><div class="t"><h2 data-t="m0">Men Alımbek Jumamuratovpan</h2><p data-t="m1">Saytıńızdı basınan aqırına shekem ózim jasayman. Sorawıńız bolsa, tikkeley maǵan jazasız.</p><p data-t="m3">Kegeyli rayonı qánigelestirilgen mektebiniń saytı menen portalın men jasadım.</p><p data-t="m2">2023-jılı Udacity platformasında Front-End Development kursın pitkerdim. Qaraqalpaq, ózbek hám rus tillerinde sóylesemen.</p><p data-t="m4">Mende British Council másláhátshi sertifikatı da bar.</p></div></div></section>
+<section id="call" class="band"><div class="in"><div><h2 data-t="e0">Saytıńız haqqında sóyleseyik</h2><a class="tel" href="tel:+998906543398">+998 90 654 33 98</a></div><div class="row"><a class="btn alt tg" href="https://t.me/mr_successor" target="_blank" rel="noopener">Telegram: @mr_successor</a><a class="btn w wa" href="https://wa.me/998906543398" target="_blank" rel="noopener">WhatsApp</a></div></div></section>
+</main>
+<footer><div class="in"><span data-t="m9">Alımbek Jumamuratov</span><span>alimbek.uz</span></div></footer>
+<script>
+/* ===== Bahalar usı jerde. Mısalı: one:'1 000 000' ===== */
+const PRICES={one:null,many:null,care:null,bot:null,portal:null,logo:null,maps:null};
+const DRAFT=false; /* false: bos baha ornına «Bahasın sorań» shıǵadı */
+{
+const $=i=>document.getElementById(i),all=s=>[...document.querySelectorAll(s)];
+const T={qq:{},
+kk:{"n1": "Жумысларым", "n2": "Баҳалар", "n3": "Байланыс", "h1": "Кафеңиз ямаса дүканыңыз ушын сайт", "sub": "Клиент меню ҳәм баҳаларды телефонынан көреди, мәнзилиңизди картадан табады ҳәм бир басып қоңыраў етеди. Нөкистеги кафе, дүкан ҳәм ресторанлар ушын ислеймен. Telegram-бот та жасайман.", "b1": "Telegramда жазыў", "b2": "Қоңыраў етиў", "alt": "Кафе имараты ҳәм оның телефондағы сайты", "open": "Ашық, 09:00–22:00", "p1": "Қоңыраў", "p2": "Карта", "t0": "Өз сайтыңызды көрип көриң", "t1": "Бизнес түри", "t2": "Бизнесиңиздиң аты", "t3": "Усындай сайт керек", "t4": "Бул үлги. Сүўрет, меню ҳәм баҳалар мысал ушын қойылған.", "f0": "Сайтыңызда не болады", "f1": "Меню ямаса товарлар", "g1": "Ҳәр бириниң сүўрети ҳәм баҳасы менен.", "f2": "Мәнзил ҳәм жумыс ўақты", "g2": "Карта ашылады, клиент жолды өзи табады.", "f3": "Қоңыраў ҳәм Telegram", "g3": "Бир басып сизге қоңыраў етеди ямаса жазады.", "f4": "Бир неше тил", "g4": "Қарақалпақ, өзбек, рус. Керек болса, инглис тили де.", "f5": "Өзиңиздиң .uz мәнзилиңиз", "g5": "Атын визиткаға ҳәм вывескаға жазыўға болады.", "f6": "Телефонға қолайлы", "g6": "Телефонда да, компьютерде де анық көринеди.", "q0": "Бизнесиңиз ушын Telegram-бот", "q1": "Клиент Telegramнан шықпай-ақ буйыртпа береди ямаса орын бронлайды.", "q2": "Буйыртпа қабыллаў", "q3": "Меню ямаса товарлар ботта көринеди, клиент керегин таңлайды.", "q4": "Орын бронлаў", "q5": "Клиент күнди ҳәм ўақытты өзи таңлайды.", "q6": "Сизге хабар", "q7": "Ҳәр бир буйыртпа сизиң Telegramыңызға келеди.", "q8": "Бот ҳаққында жазыў", "q9": "Сизиң ботыңыз", "u1": "Ассалаўма әлейкум! Сизге не керек?", "u2": "Меню", "u3": "Қай күнге ҳәм неше адамға?", "u4": "Шемби, 19:00, 4 адам", "u5": "Орын бронланды. Сизди күтемиз!", "u6": "Бул сәўбет мысал ушын.", "v0": "Басқа хызметлер", "v1": "Мектеп порталы", "v2": "Жеке мектеплер ҳәм оқыў орайлары ушын. Қатнас, тест ҳәм ҳүжжетлер бир жерде.", "v3": "Логотип ҳәм визитка", "v4": "Сайтыңыз бенен бир түсте ҳәм бир стильде.", "v5": "Google Maps ҳәм Yandex Maps", "v6": "Кафеңизди ямаса дүканыңызды картаға қосаман. Мәнзил, жумыс ўақты ҳәм телефон көринип турады.", "w0": "Мен жасаған сайтлар", "w9": "Үшеўи де ҳәзир ислеп тур. Ашып, өзиңиз көриң.", "w1": "Кегейли районы қәнигелестирилген мектебиниң сайты, төрт тилде. Жаңалықлар, сабақ кестеси, қабыллаў ҳәм мектеп порталы бар. 2024-жылдан бери жүргизип келемен.", "go": "Сайтты ашыў", "w2": "Қарақалпақ тилиндеги жаңалықлар сайты, кирилл ҳәм латын әлипбесинде. Ҳаўа райы ҳәм валюта курсы да бар.", "w3": "Арал теңизине саяҳатлар, төрт тилде. Клиент баҳаны өзи есаплайды ҳәм саяҳатты сайттан бронлайды.", "s0": "Қалай ислеймиз", "s1": "Сөйлесемиз", "r1": "Бизнесиңиз ҳәм сизге не керек екени ҳаққында айтып бересиз.", "s2": "Материал жыйнаймыз", "r2": "Меню, баҳалар ҳәм сүўретлерди маған жибересиз.", "s3": "Үлгини көресиз", "r3": "Сайтты телефоныңызда көрип, нени өзгертиў кереклигин айтасыз.", "s4": "Сайт ашылады", "r4": "Сиз «болады» дегеннен кейин сайт .uz мәнзилиңизде иске түседи.", "c1": "Бир бетли сайт", "d1": "Меню ямаса хызметлер, жумыс ўақты, карта, қоңыраў түймеси.", "c2": "Көп бетли сайт", "d2": "Товарлар каталогы, жаңалықлар, бронлаў, бир неше тил.", "c3": "Ай сайын жаңалаў", "d3": "Баҳа, меню ҳәм сүўретлерди сиз ушын өзгертип тураман.", "c4": "Telegram-бот", "d4": "Буйыртпа ҳәм брон қабыллаў, сизге хабар жибериў.", "d5": "Қатнас, тест ҳәм ҳүжжетлер. Мектеп ҳәм оқыў орайлары ушын.", "d6": "Екеўи бирге ямаса биреўи.", "d7": "Кафеңизди ямаса дүканыңызды картаға қосыў.", "m0": "Мен Алымбек Жумамуратовпан", "m1": "Сайтыңызды басынан ақырына шекем өзим жасайман. Сораўыңыз болса, тиккелей маған жазасыз.", "m3": "Кегейли районы қәнигелестирилген мектебиниң сайты менен порталын мен жасадым.", "m2": "2023-жылы Udacity платформасында Front-End Development курсын питкердим. Қарақалпақ, өзбек ҳәм рус тиллеринде сөйлесемен.", "m4": "Менде British Council мәсләҳәтши сертификаты да бар.", "e0": "Сайтыңыз ҳаққында сөйлесейик", "m9": "Алымбек Жумамуратов"},
+uz:{n1:'Ishlarim',n2:'Narxlar',n3:'Aloqa',q0:'Biznesingiz uchun Telegram-bot',q1:'Mijoz Telegramdan chiqmasdan buyurtma beradi yoki joy bron qiladi.',q2:'Buyurtma qabul qilish',q3:'Menyu yoki tovarlar botda ko‘rinadi, mijoz keragini tanlaydi.',q4:'Joy bron qilish',q5:'Mijoz kun va vaqtni o‘zi tanlaydi.',q6:'Sizga xabar',q7:'Har bir buyurtma sizning Telegramingizga keladi.',q8:'Bot haqida yozish',q9:'Sizning botingiz',u1:'Assalomu alaykum! Sizga nima kerak?',u2:'Menyu',u3:'Qaysi kunga va necha kishiga?',u4:'Shanba, 19:00, 4 kishi',u5:'Joy bron qilindi. Sizni kutamiz!',u6:'Bu suhbat misol uchun.',v0:'Boshqa xizmatlar',m3:'Kegeyli tumani ixtisoslashtirilgan maktabining sayti va portalini men yaratganman.',m4:'Menda British Council maslahatchi sertifikati ham bor.',v1:'Maktab portali',v2:'Xususiy maktablar va o‘quv markazlari uchun. Davomat, testlar va hujjatlar bir joyda.',v3:'Logotip va vizitka',v4:'Saytingiz bilan bir xil rang va uslubda.',v5:'Google Maps va Yandex Maps',v6:'Kafengiz yoki do‘koningizni xaritaga qo‘shaman. Manzil, ish vaqti va telefon ko‘rinib turadi.',d5:'Davomat, testlar va hujjatlar. Maktab va o‘quv markazlari uchun.',d6:'Ikkalasi birga yoki bittasi.',d7:'Kafengiz yoki do‘koningizni xaritaga qo‘shish.',c4:'Telegram-bot',d4:'Buyurtma va bron qabul qilish, sizga xabar yuborish.',h1:'Kafengiz yoki do‘koningiz uchun sayt',sub:'Mijoz menyu va narxlarni telefonidan ko‘radi, manzilingizni xaritadan topadi va bir bosishda qo‘ng‘iroq qiladi. Nukusdagi kafe, do‘kon va restoranlar uchun ishlayman. Telegram-bot ham qilaman.',b1:'Telegramda yozish',b2:'Qo‘ng‘iroq qilish',alt:'Kafe binosi va uning telefondagi sayti',open:'Ochiq, 09:00–22:00',p1:'Qo‘ng‘iroq',p2:'Xarita',t0:'O‘z saytingizni ko‘rib ko‘ring',t1:'Biznes turi',t2:'Biznesingiz nomi',t3:'Shunday sayt kerak',t4:'Bu namuna. Rasm, menyu va narxlar misol uchun qo‘yilgan.',f0:'Saytingizda nimalar bo‘ladi',f1:'Menyu yoki tovarlar',g1:'Har birining rasmi va narxi bilan.',f2:'Manzil va ish vaqti',g2:'Xarita ochiladi, mijoz yo‘lni o‘zi topadi.',f3:'Qo‘ng‘iroq va Telegram',g3:'Bir bosishda sizga qo‘ng‘iroq qiladi yoki yozadi.',f4:'Bir nechta til',g4:'Qoraqalpoq, o‘zbek, rus. Kerak bo‘lsa, ingliz tili ham.',f5:'O‘zingizning .uz manzilingiz',g5:'Uni vizitka va peshlavhaga yozish mumkin.',f6:'Telefonga qulay',g6:'Telefonda ham, kompyuterda ham aniq ko‘rinadi.',w0:'Men qilgan saytlar',w9:'Uchalasi ham hozir ishlab turibdi. Ochib, o‘zingiz ko‘ring.',w1:'Kegeyli tumani ixtisoslashtirilgan maktabining sayti, to‘rt tilda. Yangiliklar, dars jadvali, qabul va maktab portali bor. 2024-yildan beri yuritib kelaman.',w2:'Qoraqalpoq tilidagi yangiliklar sayti, kirill va lotin alifbosida. Ob-havo va valyuta kursi ham bor.',w3:'Orol dengiziga sayohatlar, to‘rt tilda. Mijoz narxni o‘zi hisoblaydi va sayohatni saytdan bron qiladi.',go:'Saytni ochish',s0:'Qanday ishlaymiz',s1:'Gaplashamiz',r1:'Biznesingiz va sizga nima kerakligi haqida aytib berasiz.',s2:'Material yig‘amiz',r2:'Menyu, narxlar va rasmlarni menga yuborasiz.',s3:'Namunani ko‘rasiz',r3:'Saytni telefoningizda ko‘rib, nimani o‘zgartirish kerakligini aytasiz.',s4:'Sayt ochiladi',r4:'Siz «bo‘ladi» deganingizdan keyin sayt .uz manzilingizda ishga tushadi.',c1:'Bir sahifali sayt',d1:'Menyu yoki xizmatlar, ish vaqti, xarita, qo‘ng‘iroq tugmasi.',c2:'Ko‘p sahifali sayt',d2:'Tovarlar katalogi, yangiliklar, bron qilish, bir nechta til.',c3:'Har oy yangilab turish',d3:'Narx, menyu va rasmlarni siz uchun o‘zgartirib turaman.',m0:'Men Alimbek Jumamuratovman',m1:'Saytingizni boshidan oxirigacha o‘zim qilaman. Savolingiz bo‘lsa, to‘g‘ridan-to‘g‘ri menga yozasiz.',m2:'2023-yilda Udacity platformasida Front-End Development kursini tugatganman. Qoraqalpoq, o‘zbek va rus tillarida gaplashaman.',e0:'Saytingiz haqida gaplashaylik',m9:'Alimbek Jumamuratov'},
+ru:{n1:'Работы',n2:'Цены',n3:'Контакты',q0:'Telegram-бот для вашего бизнеса',q1:'Клиент делает заказ или бронирует место, не выходя из Telegram.',q2:'Приём заказов',q3:'Меню или товары видны в боте, клиент выбирает нужное.',q4:'Бронь места',q5:'Клиент сам выбирает день и время.',q6:'Сообщение вам',q7:'Каждый заказ приходит вам в Telegram.',q8:'Написать о боте',q9:'Ваш бот',u1:'Здравствуйте! Что вам нужно?',u2:'Меню',u3:'На какой день и сколько человек?',u4:'Суббота, 19:00, 4 человека',u5:'Место забронировано. Ждём вас!',u6:'Этот разговор показан для примера.',v0:'Другие услуги',m3:'Я сделал сайт и портал специализированной школы Кегейлийского района.',m4:'Есть и сертификат консультанта British Council.',v1:'Школьный портал',v2:'Для частных школ и учебных центров. Посещаемость, тесты и документы в одном месте.',v3:'Логотип и визитка',v4:'В одном цвете и стиле с вашим сайтом.',v5:'Google Maps и Yandex Maps',v6:'Добавлю ваше кафе или магазин на карту. Адрес, часы работы и телефон будут видны.',d5:'Посещаемость, тесты и документы. Для школ и учебных центров.',d6:'Вместе или что-то одно.',d7:'Добавлю ваше кафе или магазин на карту.',c4:'Telegram-бот',d4:'Приём заказов и брони, сообщения вам.',h1:'Сайт для вашего кафе или магазина',sub:'Клиент видит меню и цены в телефоне, находит вас на карте и звонит одним нажатием. Делаю сайты для кафе, магазинов и ресторанов Нукуса. Telegram-ботов тоже делаю.',b1:'Написать в Telegram',b2:'Позвонить',alt:'Здание кафе и его сайт в телефоне',open:'Открыто, 09:00–22:00',p1:'Позвонить',p2:'Карта',t0:'Посмотрите, каким будет ваш сайт',t1:'Вид бизнеса',t2:'Название вашего бизнеса',t3:'Хочу такой сайт',t4:'Это образец. Картинка, меню и цены показаны для примера.',f0:'Что будет на вашем сайте',f1:'Меню или товары',g1:'С фотографией и ценой каждой позиции.',f2:'Адрес и часы работы',g2:'Открывается карта, и клиент сам находит дорогу.',f3:'Звонок и Telegram',g3:'Клиент звонит или пишет вам одним нажатием.',f4:'Несколько языков',g4:'Каракалпакский, узбекский, русский. При желании и английский.',f5:'Свой адрес .uz',g5:'Его можно написать на визитке и вывеске.',f6:'Удобно в телефоне',g6:'Хорошо читается и в телефоне, и на компьютере.',w0:'Сайты, которые я сделал',w9:'Все три сейчас работают. Откройте и посмотрите сами.',w1:'Сайт специализированной школы Кегейлийского района на четырёх языках. Новости, расписание, приём и школьный портал. Веду его с 2024 года.',w2:'Новостной сайт на каракалпакском языке, на кириллице и латинице. Есть погода и курс валют.',w3:'Туры на Аральское море, на четырёх языках. Клиент сам считает цену и бронирует тур на сайте.',go:'Открыть сайт',s0:'Как мы работаем',s1:'Разговариваем',r1:'Вы рассказываете о своём бизнесе и о том, что вам нужно.',s2:'Собираем материал',r2:'Вы присылаете мне меню, цены и фотографии.',s3:'Смотрите образец',r3:'Открываете сайт в своём телефоне и говорите, что поправить.',s4:'Сайт открывается',r4:'После вашего согласия сайт начинает работать на вашем адресе .uz.',c1:'Сайт на одну страницу',d1:'Меню или услуги, часы работы, карта, кнопка звонка.',c2:'Сайт на несколько страниц',d2:'Каталог товаров, новости, бронирование, несколько языков.',c3:'Обновление каждый месяц',d3:'Меняю для вас цены, меню и фотографии.',m0:'Меня зовут Алимбек Жумамуратов',m1:'Я делаю ваш сайт сам, от начала до конца. С любым вопросом вы пишете прямо мне.',m2:'В 2023 году окончил курс Front-End Development на платформе Udacity. Говорю на каракалпакском, узбекском и русском.',e0:'Давайте поговорим о вашем сайте',m9:'Алимбек Жумамуратов'},
+en:{n1:'Work',n2:'Prices',n3:'Contact',q0:'A Telegram bot for your business',q1:'Customers order or book a table without leaving Telegram.',q2:'Takes orders',q3:'Your menu or products show in the bot, and customers pick what they need.',q4:'Book a table',q5:'Customers choose the day and time themselves.',q6:'Messages you',q7:'Every order arrives in your Telegram.',q8:'Ask about a bot',q9:'Your bot',u1:'Hello! What would you like?',u2:'Menu',u3:'Which day, and for how many people?',u4:'Saturday, 19:00, 4 people',u5:'Your table is booked. See you then!',u6:'This chat is only an example.',v0:'Other services',m3:'I built the website and portal of the Kegeyli district specialized school.',m4:'I also hold a British Council counsellor certificate.',v1:'School portal',v2:'For private schools and learning centres. Attendance, tests and documents in one place.',v3:'Logo and business card',v4:'In the same colours and style as your website.',v5:'Google Maps and Yandex Maps',v6:'I add your cafe or shop to the map, with your address, opening hours and phone number.',d5:'Attendance, tests and documents. For schools and learning centres.',d6:'Both together, or just one.',d7:'Adding your cafe or shop to the map.',c4:'Telegram bot',d4:'Takes orders and bookings, and sends them to you.',h1:'A website for your cafe or shop',sub:'Customers see your menu and prices on their phone, find you on the map and call in one tap. I build websites for cafes, shops and restaurants in Nukus, Uzbekistan, and Telegram bots too.',b1:'Message on Telegram',b2:'Call',alt:'A cafe and its website on a phone',open:'Open, 09:00–22:00',p1:'Call',p2:'Map',t0:'See what your website could look like',t1:'Type of business',t2:'Name of your business',t3:'I want a site like this',t4:'This is a sample. The picture, menu and prices are only examples.',f0:'What your website will have',f1:'Menu or products',g1:'Each one with its photo and price.',f2:'Address and opening hours',g2:'The map opens and customers find the way themselves.',f3:'Call and Telegram',g3:'Customers call or message you in one tap.',f4:'Several languages',g4:'Karakalpak, Uzbek and Russian, and English if you need it.',f5:'Your own .uz address',g5:'You can print it on your business card and shop sign.',f6:'Made for phones',g6:'Easy to read on a phone and on a computer.',w0:'Websites I built',w9:'All three are running now. Open them and see for yourself.',w1:'The website of Kegeyli District Specialized School, in four languages, with news, timetables, admissions and a school portal. I have run it since 2024.',w2:'A news website in Karakalpak, in both Cyrillic and Latin script, with weather and exchange rates.',w3:'Aral Sea tours, in four languages. Customers work out the price themselves and book the tour on the site.',go:'Open the site',s0:'How we work',s1:'We talk',r1:'You tell me about your business and what you need.',s2:'We gather the material',r2:'You send me your menu, prices and photos.',s3:'You see a draft',r3:'You open the site on your phone and tell me what to change.',s4:'The site opens',r4:'Once you say yes, it starts working on your own .uz address.',c1:'One-page website',d1:'Menu or services, opening hours, map, call button.',c2:'Website with several pages',d2:'Product catalogue, news, booking, several languages.',c3:'Monthly updates',d3:'I change your prices, menu and photos for you.',m0:'I’m Alimbek Jumamuratov',m1:'I build your website myself, from start to finish. If you have a question, you write directly to me.',m2:'I completed the Front-End Development course on Udacity in 2023. I speak Karakalpak, Uzbek, Russian and English.',e0:'Let’s talk about your website',m9:'Alimbek Jumamuratov'}};
+for(const e of all('[data-t]'))T.qq[e.dataset.t]=e.textContent;
+const X={
+qq:{k:['Kafe','Dúkan','Restoran'],y:['Siziń kafeńiz','Siziń dúkanıńız','Siziń restoranıńız'],i:[[['Laǵman','32 000'],['Samsa','9 000'],['Kók shay','5 000']],[['Kúrteshe','420 000'],['Ayaq kiyim','350 000'],['Sumka','180 000']],[['Kábap','28 000'],['Palaw','38 000'],['Salat','22 000']]],no:'Bul jerge bahańız jazıladı',ask:'Bahasın sorań',c:'sum',msg:(t,n)=>'Assalawma áleykum! Maǵan sayt kerek. Biznes túri: '+t+(n?'. Atı: '+n:'')+'.',title:'Alımbek sayt jasaydı',h:'kaa-Latn'},
+kk:{k:['Кафе','Дүкан','Ресторан'],y:['Сизиң кафеңиз','Сизиң дүканыңыз','Сизиң рестораныңыз'],i:[[['Лағман','32 000'],['Самса','9 000'],['Көк шай','5 000']],[['Күртеше','420 000'],['Аяқ кийим','350 000'],['Сумка','180 000']],[['Кәбап','28 000'],['Палаў','38 000'],['Салат','22 000']]],no:'Бул жерге баҳаңыз жазылады',ask:'Баҳасын сораң',c:'сум',msg:(t,n)=>'Ассалаўма әлейкум! Маған сайт керек. Бизнес түри: '+t+(n?'. Аты: '+n:'')+'.',title:'Алымбек сайт жасайды',h:'kaa-Cyrl'},
+uz:{k:['Kafe','Do‘kon','Restoran'],y:['Sizning kafengiz','Sizning do‘koningiz','Sizning restoraningiz'],i:[[['Lag‘mon','32 000'],['Somsa','9 000'],['Ko‘k choy','5 000']],[['Kurtka','420 000'],['Poyabzal','350 000'],['Sumka','180 000']],[['Kabob','28 000'],['Palov','38 000'],['Salat','22 000']]],no:'Bu yerga narxingiz yoziladi',ask:'Narxini so‘rang',c:'so‘m',msg:(t,n)=>'Assalomu alaykum! Menga sayt kerak. Biznes turi: '+t+(n?'. Nomi: '+n:'')+'.',title:'Alimbek sayt qiladi',h:'uz'},
+ru:{k:['Кафе','Магазин','Ресторан'],y:['Ваше кафе','Ваш магазин','Ваш ресторан'],i:[[['Лагман','32 000'],['Самса','9 000'],['Зелёный чай','5 000']],[['Куртка','420 000'],['Обувь','350 000'],['Сумка','180 000']],[['Шашлык','28 000'],['Плов','38 000'],['Салат','22 000']]],no:'Здесь будет ваша цена',ask:'Спросите цену',c:'сум',msg:(t,n)=>'Здравствуйте! Мне нужен сайт. Вид бизнеса: '+t+(n?'. Название: '+n:'')+'.',title:'Алимбек делает сайты',h:'ru'},
+en:{k:['Cafe','Shop','Restaurant'],y:['Your cafe','Your shop','Your restaurant'],i:[[['Lagman noodles','32 000'],['Samsa','9 000'],['Green tea','5 000']],[['Jacket','420 000'],['Shoes','350 000'],['Bag','180 000']],[['Kebab','28 000'],['Plov','38 000'],['Salad','22 000']]],no:'Your price goes here',ask:'Ask for a price',c:'soʻm',msg:(t,n)=>'Hello! I need a website. Type of business: '+t+(n?'. Name: '+n:'')+'.',title:'Alimbek builds websites',h:'en'}};
+const BOT={"kk": "Ассалаўма әлейкум! Маған Telegram-бот керек.", "uz": "Assalomu alaykum! Menga Telegram-bot kerak.", "ru": "Здравствуйте! Мне нужен Telegram-бот.", "en": "Hello! I need a Telegram bot.", "qq": "Assalawma áleykum! Maǵan Telegram-bot kerek."},OTH={"kk": "Ассалаўма әлейкум! Хызметлериңиз ҳаққында сорамақшы едим.", "uz": "Assalomu alaykum! Xizmatlaringiz haqida so‘ramoqchi edim.", "ru": "Здравствуйте! Хочу спросить о ваших услугах.", "en": "Hello! I have a question about your services.", "qq": "Assalawma áleykum! Xızmetlerińiz haqqında soramaqshı edim."};
+const PIC=[
+'<path fill="#0b7a75" d="M0 0h230v84H0z"/><path fill="#075550" d="M0 62h230v22H0z"/><ellipse cx="78" cy="66" rx="44" ry="7" fill="#04403c"/><path fill="#fff" d="M38 38h80q0 26-24 28H62Q38 64 38 38"/><ellipse cx="78" cy="38" rx="40" ry="9" fill="#f0a92a"/><path d="M48 37q14-8 28 1t32-2M54 41q16 6 40-1" stroke="#fff4d9" stroke-width="3" fill="none"/><circle cx="70" cy="37" r="4" fill="#d0341d"/><circle cx="92" cy="39" r="3.5" fill="#2fa157"/><path fill="#ffc23d" d="M152 40h34v18q0 9-9 9h-16q-9 0-9-9z"/><path d="M186 45h5q7 0 7 7t-7 7h-5" fill="none" stroke="#ffc23d" stroke-width="4"/><path d="M163 34q-5-6 0-11M175 34q-5-6 0-11" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>',
+'<path fill="#fff4d9" d="M0 0h230v84H0z"/><path stroke="#191d3a" stroke-width="4" d="M20 14h190"/><path fill="#d0341d" d="M46 24l16-6 16 6 12 14-9 6-5-5v33H48V39l-5 5-9-6z"/><path fill="#a52613" d="M62 18l16 6 12 14-9 6-5-5v33H62z"/><path fill="#0b7a75" d="M112 72V54q8 2 12-4 8 12 26 12 5 2 5 10z"/><path fill="#191d3a" d="M110 72h47v5h-47z"/><path fill="#ffc23d" d="M174 38h38l5 38h-48z"/><path d="M183 40v-6q0-10 10-10t10 10v6" stroke="#8a4a22" stroke-width="4" fill="none"/>',
+'<path fill="#191d3a" d="M0 0h230v84H0z"/><path fill="#d0341d" d="M0 64h230v20H0z"/><ellipse cx="115" cy="62" rx="82" ry="12" fill="#fff"/><ellipse cx="115" cy="60" rx="64" ry="8" fill="#e9dcc0"/><path d="M56 56 178 38M60 64l122-14" stroke="#cfd2ea" stroke-width="3"/><g fill="#a65c2c"><rect x="76" y="42" width="18" height="15" rx="5"/><rect x="101" y="38" width="18" height="15" rx="5"/><rect x="126" y="35" width="18" height="15" rx="5"/><rect x="84" y="54" width="18" height="13" rx="5"/><rect x="109" y="51" width="18" height="13" rx="5"/></g><circle cx="150" cy="58" r="6" fill="#d0341d"/><circle cx="67" cy="58" r="5" fill="#2fa157"/><path d="M98 28q-6-7 0-14M118 24q-6-7 0-14" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>'];
+const GOODS=['<path d="M70 382h54v28H70zM140 382h60v28h-60z" fill="#ffc23d"/><circle cx="84" cy="376" r="9" fill="#d0341d"/><circle cx="106" cy="375" r="10" fill="#a65c2c"/><path d="M150 362h14v20h-14zM172 356h12v26h-12z" fill="#fff"/>','<path d="M76 330l16-8 16 8 8 14-8 5v36H76v-36l-8-5z" fill="#d0341d"/><path d="M150 340h36l5 44h-46z" fill="#ffc23d"/><path d="M160 342v-8q0-8 8-8t8 8v8" stroke="#8a4a22" stroke-width="4" fill="none"/>','<path d="M66 392h60v5H66zM94 397h5v13h-5zM142 392h58v5h-58zM169 397h5v13h-5z" fill="#fff"/><path d="M88 372h14v20H88zM160 372h14v20h-14z" fill="#d0341d"/><path d="M95 372v-9M167 372v-9" stroke="#ffc23d" stroke-width="5" stroke-linecap="round"/>'];
+let a='',o='',r='';
+for(let i=0;i<10;i++){const x=22+i*47.8,x2=x+47.8,b=-4+i*53,b2=b+53;if(!(i%2))a+=`M${x} 176H${x2}L${b2} 238H${b}z`;const s=`M${b} 237H${b2}v6a26.5 17 0 0 1-53 0z`;i%2?o+=s:r+=s}
+$('st').setAttribute('d',a);$('sco').setAttribute('d',o);$('scr').setAttribute('d',r);
+let S={l:'qq',k:0,n:''};
+function draw(){
+ const t=T[S.l],x=X[S.l],n=S.n.trim(),name=n||x.y[S.k];
+ document.documentElement.lang=x.h;document.title=x.title;
+ for(const e of all('[data-t]'))e.textContent=t[e.dataset.t];
+ for(const l of ['qq','kk','uz','ru','en'])$('l-'+l).setAttribute('aria-pressed',l===S.l);
+ x.k.forEach((w,i)=>{$('k'+i).textContent=w;$('k'+i).setAttribute('aria-pressed',i===S.k)});
+ $('nm').textContent=name;$('sign').textContent=name;$('sign').setAttribute('font-size',Math.min(38,Math.floor(660/Math.max(name.length,1))));
+ $('pic').innerHTML='<svg viewBox="0 0 230 84" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'+PIC[S.k]+'</svg>';$('goods').innerHTML=GOODS[S.k];
+ $('it').innerHTML=x.i[S.k].map(([p,q])=>`<li><span>${p}</span><b>${q}</b></li>`).join('');
+ for(const e of all('[data-p]')){const v=PRICES[e.dataset.p];e.textContent=v?v+' '+x.c:DRAFT?x.no:x.ask;e.classList.toggle('no',!v&&DRAFT)}
+ const m=encodeURIComponent(x.msg(x.k[S.k],n));
+ for(const e of all('.tg'))e.href='https://t.me/mr_successor?text='+m;
+ for(const e of all('.tb'))e.href='https://t.me/mr_successor?text='+encodeURIComponent(BOT[S.l]);
+ for(const e of all('.ot'))e.href='https://t.me/mr_successor?text='+encodeURIComponent(OTH[S.l]);
+ for(const e of all('.wa'))e.href='https://wa.me/998906543398?text='+m;
+ try{localStorage.setItem('alimbek-lang',S.l)}catch{}
+}
+for(const l of ['qq','kk','uz','ru','en'])$('l-'+l).onclick=()=>{S.l=l;draw()};
+for(const i of [0,1,2])$('k'+i).onclick=()=>{S.k=i;draw()};
+$('biz').oninput=e=>{S.n=e.target.value;draw()};
+const start=d=>{try{const l=localStorage.getItem('alimbek-lang');if(T[l])S.l=l}catch{}if(d&&T[d.l])S=d;$('biz').value=S.n;draw()};
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}
+</script>
+</body>
+</html>
