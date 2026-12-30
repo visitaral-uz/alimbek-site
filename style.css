@@ -254,4 +254,4 @@ fieldset{border:0;margin:0;padding:0;min-width:0}#calc .in{display:grid;grid-tem
 .stp{background:var(--ink);color:#fff}.stp ol{list-style:none;margin:28px 0 0;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:26px 28px}.stp li{counter-increment:s;border-top:3px solid var(--sun);padding-top:16px}.stp li::before{content:counter(s);display:block;font-weight:800;font-size:30px;line-height:1;color:var(--sun);margin-bottom:12px}.stp h3{font-size:20px}.stp li p{margin-top:6px;color:#d9dcf0}
 .wide{width:100%;height:auto;border-radius:18px;margin-top:40px;display:block}.cvs{display:flex;gap:20px;justify-content:center;align-items:flex-start}.cvs img{width:calc(50% - 10px);max-width:290px;height:auto;border-radius:6px;box-shadow:0 22px 34px -16px #191d3a99}.cvs img+img{margin-top:44px}
 @media(max-width:900px){.sto .in{grid-template-columns:1fr}}
-.go+.go{margin-left:22px}
+.go+.go{margin-left:22px}@media(max-width:520px){.go+.go{margin-left:0}.go:has(+.go){margin-right:22px}}
