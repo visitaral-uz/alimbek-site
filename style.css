@@ -139,7 +139,7 @@ header .in{max-width:1320px;padding:12px 0}
 nav{gap:26px}nav a{white-space:nowrap}nav a[aria-current]{color:var(--sun)}
 .lang{background:#2b3056}.lang button{color:#fff;min-width:38px;height:40px}.lang button[aria-pressed=true]{background:var(--sun);color:var(--ink)}
 .mb{display:none;place-items:center;flex:none;width:46px;height:46px;padding:0;border:0;border-radius:12px;background:none;color:#fff;cursor:pointer;order:3}.mb .x{display:none}.mb[aria-expanded=true] .x{display:block}.mb[aria-expanded=true] .o{display:none}
-@media(max-width:1230px){nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--ink);padding:2px max(5vw,18px) 20px;font-size:21px;max-height:calc(100dvh - 68px);overflow:auto;box-shadow:0 24px 30px -10px #0008}nav.on{display:flex}nav a{padding:14px 0;border-bottom:1px solid #3a3f66}nav :focus-visible{outline-offset:-3px}.mb{display:grid}}
+@media(max-width:1270px){nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--ink);padding:2px max(5vw,18px) 20px;font-size:21px;max-height:calc(100dvh - 68px);overflow:auto;box-shadow:0 24px 30px -10px #0008}nav.on{display:flex}nav a{padding:14px 0;border-bottom:1px solid #3a3f66}nav :focus-visible{outline-offset:-3px}.mb{display:grid}}
 @media(max-width:400px){.lang button{min-width:32px}.lang{padding:2px}.logo{font-size:17px}}@media(max-width:345px){.logo{font-size:15px}.lang button{min-width:28px;font-size:13px}header .in{gap:6px}.mb{width:40px}}
 .btn.y{background:var(--sun);color:var(--ink)}.btn.y:hover{background:#ffd06a}.btn.o{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}.btn.o:hover{background:#fff;color:var(--ink)}.btn.k{background:var(--ink)}.btn.k:hover{background:#30365f}.btn.l{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.btn.l:hover{background:var(--cream)}
 /* first screen */
@@ -234,3 +234,16 @@ fieldset{border:0;margin:0;padding:0;min-width:0}#calc .in{display:grid;grid-tem
 #gn{padding:20px max(5vw,18px);text-align:center;font-size:15px}.gm{grid-column:2}
 @media(max-width:900px){.pg .in{grid-template-columns:1fr}.pg .in>div:first-child{order:0!important}}@media(max-width:480px){.pp{gap:12px}.pp img{border-width:5px;border-radius:22px;width:min(100%,250px)}.pp:has(img+img) img{width:calc(50% - 6px);border-radius:18px;border-width:4px}}
 .pp{align-items:flex-start}#ph .row{margin-top:24px}
+/* logo */
+.logo{display:flex;align-items:center;gap:10px;white-space:nowrap}.logo svg{width:38px;height:38px;flex:none}.logo b{font-weight:inherit;color:var(--sun)}
+@media(max-width:520px){.logo{gap:8px}.logo svg{width:34px;height:34px}}
+@media(max-width:440px){.logo{gap:6px;font-size:15.500px}.logo svg{width:29px;height:29px}.lang button{min-width:29px;font-size:13px}.mb{width:40px}header .in{gap:7px}}@media(max-width:345px){.logo{gap:5px;font-size:14px}.logo svg{width:24px;height:24px}.lang button{min-width:24px;font-size:12px}.mb{width:36px}header .in{gap:4px}}
+.lang button{padding:0 2px}@media(max-width:345px){.lang button{padding:0;min-width:25px}.logo{font-size:13.500px}}
+/* the offer */
+.fr s,.ofb s{color:#5c5f75;font-weight:500;text-decoration-thickness:2px;white-space:nowrap}.fr b{color:#0a635f;font-weight:700}
+.sum.fr{max-width:190px;text-decoration:none}.sum.fr s{text-decoration:line-through}.sum.fr s,.sum.fr b,.ck em.fr s,.ck em.fr b{display:block}.ck em.fr{max-width:190px}.of{margin-top:6px;font-size:16px}
+.ofb{background:var(--sun);color:var(--ink);border-radius:16px;padding:14px 18px;margin:-6px 0 24px}.ofb[hidden]{display:none}.ofb b{display:block;font-weight:700;margin-bottom:6px}.ofb p{display:flex;flex-wrap:wrap;gap:2px 12px;justify-content:space-between;color:var(--ink)}.ofb p[hidden]{display:none}.ofb s{color:#3a3d57}
+@media(max-width:560px){.ck em.fr{max-width:none}.ck em.fr s,.ck em.fr b{display:inline}}@media(max-width:360px){.sum.fr{max-width:none}.sum.fr s,.sum.fr b{display:inline}}
+#have .of{grid-column:2}#ph .of{color:var(--ink)}
+.fr,.fr b{white-space:normal}.adds li>div{min-width:0}@media(max-width:480px){.adds li:has(>.sum.fr){flex-wrap:wrap}.adds li:has(>.sum.fr)>div{flex:1 1 100%}.sum.fr{max-width:none;text-align:left;padding:4px 0}.sum.fr s,.sum.fr b{display:inline}}
+@media(max-width:480px){.sum.fr{flex:1 1 100%}}.ofb s{margin-left:auto}

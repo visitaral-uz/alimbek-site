@@ -27,8 +27,12 @@ const PRICES={
  qr:'200 000',
  chan:'200 000',
  maps:'100 000',
+ lang:'350 000',
+ map:'130 000',
  care:'100 000',
  cv:'100 000',
  less:'400 000',
  portal:null,book:null,interp:null,guide:null,uni:null,trans:null};
 const URGENT=25; /* asıǵıs jumıs ushın qosılatuǵın procent */
+/* Dáslepki klientlerge biypul qosımshalar. Aksiyanı toqtatıw ushın: free:[] */
+const OFFER={clients:10,free:['lang','map']};
